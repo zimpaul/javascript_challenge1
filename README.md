@@ -7,17 +7,17 @@ This is a foundational web development project demonstrating core JavaScript con
 Demonstrate how to change HTML content using JavaScript. Write code to modify the HTML content dynamically when a button is clicked.
 
 ## Instructions Completed
--Create a new folder for your files.
--Create a new JavaScript file (with the .js file extension) and Save your JavaScript file to the new folder.
--Create a new HTML file and use the <script> tags to link the JavaScript file to this HTML file.
--Save the HTML file to the new folder.
--In your HTML file create new HTML heading and button elements.
--Add some text to your HTML heading element.
--Add an id attribute to the HTML heading element.
--Add some text to your HTML button element.
--Create a new function in your JavaScript file and give it an appropriate name using camel case.
--Inside the function body add some statements that will be executed when the function is called: Firstly use the getElementById() method to target the id of the HTML heading element inside your HTML file and store this expression in avariable name when the function is called. Then use the textContent property of the heading element to assign new text to the HTML element when the function is called.
--Use the onclick attribute event handler in the HTML button element to invoke the function when the button is clicked.
+* Create a new folder for your files.
+* Create a new JavaScript file (with the .js file extension) and Save your JavaScript file to the new folder.
+* Create a new HTML file and use the <script> tags to link the JavaScript file to this HTML file.
+* Save the HTML file to the new folder.
+* In your HTML file create new HTML heading and button elements.
+* Add some text to your HTML heading element.
+* Add an id attribute to the HTML heading element.
+* Add some text to your HTML button element.
+* Create a new function in your JavaScript file and give it an appropriate name using camel case.
+* Inside the function body add some statements that will be executed when the function is called: Firstly use the getElementById() method to target the id of the HTML heading element inside your HTML file and store this expression in avariable name when the function is called. Then use the textContent property of the heading element to assign new text to the HTML element when the function is called.
+* Use the onclick attribute event handler in the HTML button element to invoke the function when the button is clicked.
 
 ## Features
 * **Dynamic Content Update:** Changes the text of an HTML heading element on the fly.
